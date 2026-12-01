@@ -153,7 +153,7 @@ const DESTINOS = [
     meta: "Indonesia · 15 días",
     duracion: "15 días",
     ubicacion: "Bali, Indonesia",
-    fechas: "22 de mayo – 5 de junio de 2027",
+    fechas: ["1 – 15 de mayo de 2027", "22 de mayo – 5 de junio de 2027"], // una por salida, en orden
     marcaAgua: "AF Photography", // aparece en chiquito al pasar el cursor sobre una foto de la galería (solo escritorio)
     tagline: "Arrozales, templos, volcanes y mantas gigantes",
     tile: "photo-1555400038-63f5ba517a47",

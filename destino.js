@@ -153,7 +153,7 @@ function render() {
   ].filter((f) => f[1]);
   const factsHTML = `
     <div class="facts"><div class="container"><ul>
-      ${facts.map(([k, v, i]) => `<li>${icon(i, 26)}<span><small>${k}</small><strong>${esc(v)}</strong></span></li>`).join("")}
+      ${facts.map(([k, v, i]) => `<li>${icon(i, 26)}<span><small>${k}</small>${[].concat(v).map((x) => `<strong>${esc(x)}</strong>`).join("")}</span></li>`).join("")}
     </ul></div></div>`;
 
   /* ---- Descripción ---- */
